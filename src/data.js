@@ -190,9 +190,11 @@ export const documents = [
 ]
 
 /** Public Microsoft Learn transcript (Profile → Transcript → Share link). Leave empty to hide the link. */
-export const learnTranscript = ''
+export const learnTranscript = 'https://learn.microsoft.com/en-us/users/ninavardosanidze-7731/achievements/32wgubmh'
 
 export const learnModules = [
+  { title: 'Automate development tasks by using GitHub Actions', url: 'https://learn.microsoft.com/training/modules/github-actions-automate-tasks/' },
+  { title: 'Read and write files in C#', url: 'https://learn.microsoft.com/training/modules/csharp-read-write-files/' },
   { title: 'Get started with generative AI and agents in Azure', passed: true },
   { title: 'Analyze and tune query and operation performance in Azure Cosmos DB' },
   { title: 'Get ready to work with Microsoft Copilot' },

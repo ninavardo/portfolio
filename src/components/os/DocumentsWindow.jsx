@@ -47,7 +47,13 @@ function LearnModules() {
           <li key={m.title} className="flex items-center gap-3 px-3 py-2.5 sm:px-4">
             <img src="/docs/ms-learn-badge.jpg" alt="" loading="lazy" className="size-9 shrink-0 rounded-full" />
             <div className="min-w-0 flex-1 sm:flex sm:items-center sm:gap-3">
-              <p className="text-sm leading-snug text-mist/85">{m.title}</p>
+              {m.url ? (
+                <a href={m.url} target="_blank" rel="noreferrer" className="text-sm leading-snug text-mist/85 hover:text-amber hover:underline">
+                  {m.title}
+                </a>
+              ) : (
+                <p className="text-sm leading-snug text-mist/85">{m.title}</p>
+              )}
               {m.passed && (
                 <span className="mt-1 inline-block shrink-0 rounded-full border border-[#34d399]/40 bg-[#34d399]/10 px-2 py-0.5 font-mono text-[10px] text-[#6ee7b7] sm:ml-auto sm:mt-0">
                   assessment passed
