@@ -91,6 +91,30 @@ export const journey = [
 
 export const projects = [
   {
+    name: 'ezo',
+    tagline: 'Ten districts of Tbilisi, ten quiet courtyards',
+    description:
+      'Ezo is Georgian for courtyard. A small guide to Tbilisi with one quiet place in each of ten districts, from a salt lake in Gldani to the Man and Sun monument in Samgori. Each place has its own page and ink-style map, plus an archive and a form to suggest new places.',
+    image: '/projects/ezo.png',
+    live: 'https://ezo-mbnina.vercel.app',
+    code: 'https://github.com/ninavardo/ezo',
+    tags: ['Next.js', 'TypeScript', 'GSAP', 'OpenStreetMap'],
+    category: 'Websites',
+    file: 'ezo.site',
+  },
+  {
+    name: 'Halation',
+    tagline: 'Pick a day. Develop it like film.',
+    description:
+      'A film-lab experience for any birthday: enter a date and watch it develop. Scroll-driven rewind through the years, life-by-the-numbers, the moon and zodiac that night, and an archive of what the world was watching and hearing around then.',
+    image: '/projects/halation.png',
+    live: 'https://halation-silk.vercel.app',
+    code: 'https://github.com/ninavardo/halation',
+    tags: ['React', 'Vite', 'Canvas', 'Wikipedia API'],
+    category: 'Apps',
+    file: 'halation.app',
+  },
+  {
     name: 'Equora',
     tagline: 'An interactive gallery of the running horse',
     description:
